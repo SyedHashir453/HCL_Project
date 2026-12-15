@@ -1,0 +1,1 @@
+﻿Download data.csv from the Kaggle link in the root README and place it in raw/data.csv before running the Python workflow. The public repository intentionally excludes dataset copies pending license confirmation.
