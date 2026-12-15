@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+ <rect width="1280" height="720" fill="#f3f6fb"/>
+ <rect x="52" y="48" width="1176" height="624" rx="24" fill="#ffffff" stroke="#d9e2ef" stroke-width="2"/>
+ <rect x="52" y="48" width="1176" height="20" rx="10" fill="#155eef"/>
+ <text x="96" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#155eef">SALES PERFORMANCE DASHBOARD · STEP 3</text>
+ <text x="96" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#172b4d">Regular orders KPI reconciled</text>
+ <rect x="96" y="232" width="1088" height="245" rx="18" fill="#f6f9ff"/>
+ <text x="132" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="#123a70">20,726</text>
+ <text x="134" y="394" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#42526e">regular orders</text>
+ <text x="96" y="535" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#253858">Count uses non-cancelled invoices with positive quantity and at least one valid sales line, matching the Python rule.</text>
+ <line x1="96" y1="574" x2="1184" y2="574" stroke="#e5eaf2" stroke-width="2"/>
+ <text x="96" y="615" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#6b778c">Two invoices containing only invalid sale lines were excluded. Generated summary, not a UI screenshot.</text>
+ <text x="96" y="647" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#8993a4">Project folder: Project_HCL  |  Evidence type: generated result summary</text>
+</svg>

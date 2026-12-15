@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="542">
+<rect width="100%" height="100%" fill="white"/>
+<text x="270" y="34" font-family="Arial" font-size="22" font-weight="bold">Monthly net sales</text>
+<text x="261" y="87" text-anchor="end" font-family="Arial" font-size="12">2010-12</text>
+<rect x="270" y="70" width="353.84" height="22" rx="3" fill="#2563eb"/>
+<text x="631.8" y="86" font-family="Arial" font-size="12">746,723.61</text>
+<text x="261" y="121" text-anchor="end" font-family="Arial" font-size="12">2011-01</text>
+<rect x="270" y="104" width="264.62" height="22" rx="3" fill="#2563eb"/>
+<text x="542.6" y="120" font-family="Arial" font-size="12">558,448.56</text>
+<text x="261" y="155" text-anchor="end" font-family="Arial" font-size="12">2011-02</text>
+<rect x="270" y="138" width="235.52" height="22" rx="3" fill="#2563eb"/>
+<text x="513.5" y="154" font-family="Arial" font-size="12">497,026.41</text>
+<text x="261" y="189" text-anchor="end" font-family="Arial" font-size="12">2011-03</text>
+<rect x="270" y="172" width="323.17" height="22" rx="3" fill="#2563eb"/>
+<text x="601.2" y="188" font-family="Arial" font-size="12">682,013.98</text>
+<text x="261" y="223" text-anchor="end" font-family="Arial" font-size="12">2011-04</text>
+<rect x="270" y="206" width="233.31" height="22" rx="3" fill="#2563eb"/>
+<text x="511.3" y="222" font-family="Arial" font-size="12">492,367.84</text>
+<text x="261" y="257" text-anchor="end" font-family="Arial" font-size="12">2011-05</text>
+<rect x="270" y="240" width="342.17" height="22" rx="3" fill="#2563eb"/>
+<text x="620.2" y="256" font-family="Arial" font-size="12">722,094.10</text>
+<text x="261" y="291" text-anchor="end" font-family="Arial" font-size="12">2011-06</text>
+<rect x="270" y="274" width="326.95" height="22" rx="3" fill="#2563eb"/>
+<text x="604.9" y="290" font-family="Arial" font-size="12">689,977.23</text>
+<text x="261" y="325" text-anchor="end" font-family="Arial" font-size="12">2011-07</text>
+<rect x="270" y="308" width="322.29" height="22" rx="3" fill="#2563eb"/>
+<text x="600.3" y="324" font-family="Arial" font-size="12">680,156.99</text>
+<text x="261" y="359" text-anchor="end" font-family="Arial" font-size="12">2011-08</text>
+<rect x="270" y="342" width="333.36" height="22" rx="3" fill="#2563eb"/>
+<text x="611.4" y="358" font-family="Arial" font-size="12">703,510.58</text>
+<text x="261" y="393" text-anchor="end" font-family="Arial" font-size="12">2011-09</text>
+<rect x="270" y="376" width="482.19" height="22" rx="3" fill="#2563eb"/>
+<text x="760.2" y="392" font-family="Arial" font-size="12">1,017,596.68</text>
+<text x="261" y="427" text-anchor="end" font-family="Arial" font-size="12">2011-10</text>
+<rect x="270" y="410" width="506.72" height="22" rx="3" fill="#2563eb"/>
+<text x="784.7" y="426" font-family="Arial" font-size="12">1,069,368.23</text>
+<text x="261" y="461" text-anchor="end" font-family="Arial" font-size="12">2011-11</text>
+<rect x="270" y="444" width="690.00" height="22" rx="3" fill="#2563eb"/>
+<text x="855.0" y="460" font-family="Arial" font-size="12">1,456,145.80</text>
+<text x="261" y="495" text-anchor="end" font-family="Arial" font-size="12">2011-12</text>
+<rect x="270" y="478" width="205.04" height="22" rx="3" fill="#2563eb"/>
+<text x="483.0" y="494" font-family="Arial" font-size="12">432,701.06</text>
+</svg>

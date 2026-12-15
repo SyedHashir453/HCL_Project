@@ -1,0 +1,83 @@
+-- Paste each measure separately via Power BI Desktop > Modeling > New measure.
+-- Base table: VW_POWERBI_SALES_DETAIL
+
+Net Sales GBP =
+CALCULATE(
+    SUM('VW_POWERBI_SALES_DETAIL'[SALES_AMOUNT]),
+    'VW_POWERBI_SALES_DETAIL'[IS_VALID_SALES_LINE] = "Y"
+)
+
+Total Regular Orders =
+CALCULATE(
+    DISTINCTCOUNT('VW_POWERBI_SALES_DETAIL'[INVOICENO]),
+    'VW_POWERBI_SALES_DETAIL'[IS_VALID_SALES_LINE] = "Y",
+    'VW_POWERBI_SALES_DETAIL'[IS_CANCELLATION] = "N",
+    'VW_POWERBI_SALES_DETAIL'[QUANTITY] > 0
+)
+
+Average Sales per Regular Order GBP =
+DIVIDE([Net Sales GBP], [Total Regular Orders])
+
+Total Products =
+CALCULATE(
+    DISTINCTCOUNT('VW_POWERBI_SALES_DETAIL'[STOCK_CODE]),
+    'VW_POWERBI_SALES_DETAIL'[IS_VALID_SALES_LINE] = "Y"
+)
+
+Top Performing Product =
+VAR ProductRows =
+    ADDCOLUMNS(
+        VALUES('VW_POWERBI_SALES_DETAIL'[STOCK_CODE]),
+        "@Sales", [Net Sales GBP],
+        "@Name", CALCULATE(SELECTEDVALUE('VW_POWERBI_SALES_DETAIL'[PRODUCT_NAME]))
+    )
+VAR Winner =
+    TOPN(1, ProductRows, [@Sales], DESC, 'VW_POWERBI_SALES_DETAIL'[STOCK_CODE], ASC)
+RETURN
+    CONCATENATEX(Winner, [@Name] & " (" & 'VW_POWERBI_SALES_DETAIL'[STOCK_CODE] & ")", ", ")
+
+Gross Positive Sales GBP =
+CALCULATE(
+    SUM('VW_POWERBI_SALES_DETAIL'[SALES_AMOUNT]),
+    'VW_POWERBI_SALES_DETAIL'[IS_VALID_SALES_LINE] = "Y",
+    'VW_POWERBI_SALES_DETAIL'[SALES_AMOUNT] > 0
+)
+
+Return and Correction Value GBP =
+CALCULATE(
+    SUMX(
+        'VW_POWERBI_SALES_DETAIL',
+        ABS('VW_POWERBI_SALES_DETAIL'[SALES_AMOUNT])
+    ),
+    'VW_POWERBI_SALES_DETAIL'[IS_VALID_SALES_LINE] = "Y",
+    'VW_POWERBI_SALES_DETAIL'[QUANTITY] < 0
+)
+
+Absolute Valid Line Sales Value GBP =
+CALCULATE(
+    SUMX(
+        'VW_POWERBI_SALES_DETAIL',
+        ABS('VW_POWERBI_SALES_DETAIL'[SALES_AMOUNT])
+    ),
+    'VW_POWERBI_SALES_DETAIL'[IS_VALID_SALES_LINE] = "Y"
+)
+
+Product Sales Rank =
+RANKX(
+    ALLSELECTED('VW_POWERBI_SALES_DETAIL'[STOCK_CODE]),
+    [Net Sales GBP],
+    ,
+    DESC,
+    DENSE
+)
+
+-- Optional calculated column for the sales-distribution legend.
+-- Modeling > New column:
+Sales Line Type =
+SWITCH(
+    TRUE(),
+    'VW_POWERBI_SALES_DETAIL'[IS_VALID_SALES_LINE] <> "Y", "Excluded invalid line",
+    'VW_POWERBI_SALES_DETAIL'[IS_CANCELLATION] = "Y", "Cancellation",
+    'VW_POWERBI_SALES_DETAIL'[QUANTITY] < 0, "Return / correction",
+    "Positive sale"
+)
